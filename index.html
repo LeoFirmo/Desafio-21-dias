@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Desafio 21 Dias - Método Testado e Validado</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            overflow-x: hidden;
+        }
+        .blob-shape {
+            border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%;
+        }
+        .organic-border-right {
+            border-radius: 0 150px 150px 0;
+        }
+        .organic-border-left {
+            border-radius: 150px 0 0 150px;
+        }
+        .custom-green-dark { background-color: #3e744b; }
+        .custom-green-light { background-color: #a3cc54; }
+        .btn-purple { color: #8b5cf6; text-decoration: underline; font-weight: bold; }
+    </style>
+</head>
+<body class="bg-white">
+
+<body class="bg-white overflow-x-hidden">
+
+    <section class="relative min-h-screen md:min-h-[600px] flex items-center overflow-hidden pt-16 pb-10">
+        <!-- Elementos de Design de Fundo - Ocultos em telas muito pequenas para evitar poluição -->
+        <div class="absolute top-0 left-0 w-48 h-48 md:w-64 md:h-64 custom-green-light opacity-80 blob-shape -translate-x-1/2 -translate-y-1/4 -z-10"></div>
+        <div class="hidden sm:flex absolute top-20 left-10 w-20 h-40 gap-2 -z-10">
+            <div class="w-2 h-full bg-[#3e744b] opacity-40 rounded-full"></div>
+            <div class="w-2 h-full bg-[#3e744b] opacity-40 rounded-full"></div>
+            <div class="w-2 h-full bg-[#3e744b] opacity-40 rounded-full"></div>
+            <div class="w-2 h-full bg-[#3e744b] opacity-40 rounded-full"></div>
+        </div>
+
+        <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+            <div class="space-y-6 text-center md:text-left order-2 md:order-1">
+                <h2 class="text-[#3e744b] font-bold text-lg md:text-xl tracking-widest uppercase">Desafio 21 dias</h2>
+                <h1 class="text-4xl sm:text-5xl md:text-7xl font-extrabold text-[#3e744b] leading-tight">
+                    método testado<br class="hidden md:block"> e validado
+                </h1>
+                <div class="pt-4">
+                    <a href="#" class="bg-[#008a3c] hover:bg-[#006e30] text-white px-8 md:px-10 py-4 rounded-full text-lg md:text-xl font-bold transition-all shadow-lg inline-block w-full sm:w-auto">
+                        click aqui
+                    </a>
+                </div>
+            </div>
+            
+            <div class="relative order-1 md:order-2">
+                <!-- Imagem com ajuste de altura responsivo -->
+                <div class="w-full aspect-square max-w-[400px] md:max-w-none mx-auto bg-gray-200 overflow-hidden shadow-2xl" style="border-radius: 45% 55% 30% 70% / 60% 30% 70% 40%;">
+                    <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&q=80&w=800" 
+                         alt="Saúde e Fitness" 
+                         class="w-full h-full object-cover"
+                         onerror="this.src='https://placehold.co/800x800/3e744b/ffffff?text=Saúde+e+Bem+Estar'">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="custom-green-dark text-white py-16 md:py-24 relative overflow-hidden">
+        <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-10 md:gap-16 items-center">
+            
+            <div class="relative order-2">
+                <!-- Imagem do Prato Saudável - Removendo bordas fixas no mobile para fluidez -->
+                <div class="w-full h-[300px] md:h-[450px] overflow-hidden organic-border-left md:organic-border-right border-4 md:border-8 border-[#a3cc54]">
+                    <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&q=80&w=800" 
+                         alt="Refeição Saudável" 
+                         class="w-full h-full object-cover"
+                         onerror="this.src='https://placehold.co/800x800/a3cc54/ffffff?text=Refeição+Saudável'">
+                </div>
+                <div class="hidden md:block absolute -right-4 -bottom-4 w-24 h-24 custom-green-light rounded-full -z-10"></div>
+            </div>
+
+            <div class="space-y-6 order-1 text-center md:text-left">
+                <h2 class="text-3xl sm:text-4xl md:text-6xl font-black uppercase leading-tight">Plano de refeições</h2>
+                <p class="text-lg md:text-2xl leading-relaxed font-medium opacity-90">
+                    Adeus à confusão sobre o que comer. 
+                    Cada dia do desafio é cuidadosamente planejado, com refeições deliciosas e nutritivas para manter você saciado e energizado.
+                </p>
+                <div class="pt-4">
+                    <a href="#" class="bg-[#a3cc54] hover:bg-[#8eb349] text-white px-8 md:px-10 py-4 rounded-full text-lg md:text-xl font-bold transition-all shadow-lg inline-block w-full sm:w-auto">
+                        click aqui
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 md:py-24 bg-white">
+        <div class="container mx-auto px-6 text-center">
+            <h3 class="text-[#3e744b] font-bold text-base md:text-lg tracking-[0.2em] mb-4 uppercase">desafio 21 dias</h3>
+            <h2 class="text-2xl sm:text-3xl md:text-5xl font-extrabold text-[#3e744b] max-w-4xl mx-auto leading-tight mb-12">
+                Como preparar refeições saudáveis para levar para o trabalho e comendo o que gosta
+            </h2>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 md:gap-8">
+                <!-- Cards com padding ajustado para mobile -->
+                <div class="bg-gray-50 p-8 rounded-[30px] md:rounded-[40px] border-t-4 border-[#a3cc54] shadow-sm">
+                    <div class="w-14 h-14 md:w-16 md:h-16 custom-green-light rounded-full flex items-center justify-center mb-6 mx-auto">
+                        <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    </div>
+                    <h4 class="text-xl font-bold text-[#3e744b] mb-3">Praticidade</h4>
+                    <p class="text-gray-600">Economize tempo na cozinha com nosso guia passo a passo.</p>
+                </div>
+                
+                <div class="bg-gray-50 p-8 rounded-[30px] md:rounded-[40px] border-t-4 border-[#3e744b] shadow-sm">
+                    <div class="w-14 h-14 md:w-16 md:h-16 custom-green-dark rounded-full flex items-center justify-center mb-6 mx-auto">
+                        <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path></svg>
+                    </div>
+                    <h4 class="text-xl font-bold text-[#3e744b] mb-3">Saúde</h4>
+                    <p class="text-gray-600">Nutrientes balanceados para seu melhor rendimento no trabalho.</p>
+                </div>
+
+                <div class="bg-gray-50 p-8 rounded-[30px] md:rounded-[40px] border-t-4 border-[#a3cc54] shadow-sm sm:col-span-2 md:col-span-1">
+                    <div class="w-14 h-14 md:w-16 md:h-16 custom-green-light rounded-full flex items-center justify-center mb-6 mx-auto">
+                        <svg class="w-7 h-7 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                    </div>
+                    <h4 class="text-xl font-bold text-[#3e744b] mb-3">Sabor</h4>
+                    <p class="text-gray-600">Receitas que provam que comida saudável pode ser deliciosa.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-gray-50 py-16 md:py-24">
+        <div class="container mx-auto px-6 grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+            <div class="space-y-6 text-center md:text-left">
+                <h3 class="text-[#3e744b] font-bold text-base md:text-lg tracking-[0.2em] uppercase">desafio 21 dias</h3>
+                <h2 class="text-3xl md:text-5xl font-black text-[#3e744b] leading-tight">
+                    comece a comer saudavelmente com isso super receita
+                </h2>
+                <div class="pt-4">
+                    <a href="#" class="bg-[#008a3c] hover:bg-[#006e30] text-white px-8 md:px-10 py-4 rounded-full text-lg md:text-xl font-bold transition-all shadow-lg inline-block w-full sm:w-auto">
+                        click aqui
+                    </a>
+                </div>
+            </div>
+            <div class="relative">
+                <div class="w-full aspect-[4/3] overflow-hidden rounded-[40px] md:rounded-[80px] shadow-2xl md:rotate-3">
+                    <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&q=80&w=800" 
+                         alt="Receita Especial" 
+                         class="w-full h-full object-cover">
+                </div>
+                <div class="hidden sm:block absolute -top-6 -left-6 w-32 h-32 custom-green-light opacity-50 blob-shape -z-10"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé Corrigido -->
+    <footer class="bg-[#3e744b] text-white py-12 border-t border-white/10">
+        <div class="container mx-auto px-6 text-center">
+            <p class="opacity-70 text-sm md:text-base">© 2026 Desafio 21 Dias. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Script para animação suave no scroll -->
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                // Simulação de navegação ou ação do CTA
+                console.log('CTA clicado!');
+            });
+        });
+    </script>
+</body>
+</html>
